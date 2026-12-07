@@ -1,3 +1,5 @@
+github.com/kazz187/rex-sdk-go v0.0.1 h1:MVUOoze201Xmu0vPNSpX7wYo6zImm5ZA3AyChAZjOlM=
+github.com/kazz187/rex-sdk-go v0.0.1/go.mod h1:9ocdEs56jmwSS0P4Uwt4vfnobwsqGukDQFZeJNdRrZs=
 golang.org/x/sys v0.31.0 h1:ioabZlmFYtWhL+TRYpcnNlLwhyxaM9kWTDEmfnprqik=
 golang.org/x/sys v0.31.0/go.mod h1:BJP2sWEmIv4KK5OTEluFJCKSidICx8ciO85XgH3Ak8k=
 golang.org/x/term v0.30.0 h1:PQ39fJZ+mfadBm0y5WlL4vlM7Sx1Hgf13sMIY2+QS9Y=

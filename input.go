@@ -43,8 +43,8 @@ func readLines(r io.Reader, nullSep bool, bufferSize int) ([]line, error) {
 func newLine(raw string, nullSep bool) line {
 	l := line{raw: raw, display: raw, output: raw}
 	if nullSep {
-		if i := strings.IndexByte(raw, 0); i >= 0 {
-			l.display, l.output = raw[:i], raw[i+1:]
+		if before, after, ok := strings.Cut(raw, "\x00"); ok {
+			l.display, l.output = before, after
 		}
 	}
 	l.display = cleanDisplay(l.display)
