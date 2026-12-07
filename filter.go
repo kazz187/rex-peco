@@ -12,7 +12,7 @@ type matcher struct {
 
 func newMatcher(query, negationPrefix string) matcher {
 	var m matcher
-	for _, tok := range strings.Split(strings.TrimSpace(query), " ") {
+	for tok := range strings.SplitSeq(strings.TrimSpace(query), " ") {
 		switch {
 		case tok == "":
 		case negationPrefix == "":

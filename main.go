@@ -215,8 +215,7 @@ func cli(args []string, stdin *os.File, stdout, stderr io.Writer, ui prompter) i
 	if ctx.Err() != nil {
 		return fail(errors.New("received signal"))
 	}
-	var st exitStatus
-	if errors.As(err, &st) {
+	if st, ok := errors.AsType[exitStatus](err); ok {
 		return int(st)
 	}
 	if err != nil {

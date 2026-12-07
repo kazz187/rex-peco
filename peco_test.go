@@ -143,7 +143,7 @@ func TestPrintQuery(t *testing.T) {
 
 func TestLargeInput(t *testing.T) {
 	var in strings.Builder
-	for i := 0; i < 5000; i++ {
+	for i := range 5000 {
 		fmt.Fprintf(&in, "line %d\n", i)
 	}
 	ui := &fakeUI{picks: []func(rex.PickOptions) (rex.PickItem, error){typed("4321"), choose("line 4321")}}

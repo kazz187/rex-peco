@@ -10,7 +10,7 @@ history | rex-peco --query ssh
 find . -name '*.go' | rex-peco --exec 'xargs code'
 ```
 
-Built on [rex-sdk-go](../rex-sdk-go). Needs the `rex` CLI and the rexsdk Lua
+Built on [rex-sdk-go](https://github.com/kazz187/rex-sdk-go). Needs the `rex` CLI and the rexsdk Lua
 module loaded by Rex's init.lua (see the SDK's README).
 
 ```sh
